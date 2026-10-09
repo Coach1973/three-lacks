@@ -1,0 +1,26 @@
+{
+ "desktop": {
+  "small_text": [],
+  "small_count": 0,
+  "broken": [],
+  "overflow": false,
+  "errors": [],
+  "ripple_active": true
+ },
+ "mobile-light": {
+  "small_text": [],
+  "small_count": 0,
+  "broken": [],
+  "overflow": false,
+  "errors": [],
+  "ripple_active": false
+ },
+ "mobile-dark": {
+  "small_text": [],
+  "small_count": 0,
+  "broken": [],
+  "overflow": false,
+  "errors": [],
+  "ripple_active": false
+ }
+}

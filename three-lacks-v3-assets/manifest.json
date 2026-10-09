@@ -1,0 +1,22 @@
+{
+ "version": "第三版：全站真實商務攝影風格、伯樂、字級不小於20px；第一、二版保留",
+ "files": {
+  "hero-wide.webp / hero-tall.webp": "首屏（依第12週畫面放大重繪，橫直兩版）",
+  "rod.webp": "缺客戶：完整釣竿",
+  "talent-chair.webp": "缺人才：空椅子",
+  "capital.webp": "缺資金：創業工作桌",
+  "alone.webp": "單打獨鬥：堆滿各行工具的工作台",
+  "pond-many.webp": "魚池：第52週密集魚群（取代籠子圖）",
+  "pro-*.webp": "軍火庫六種專業攝影",
+  "week1/4/12/52.webp": "找到伯樂：魚由少到多",
+  "world.webp": "全球系統背景",
+  "story-*.webp": "三則紀錄配圖",
+  "gym.webp": "紀律區",
+  "final-table.webp": "結尾圓桌",
+  "share-card.webp": "分享預覽"
+ },
+ "notes": [
+  "所有圖片為示意攝影，畫面無可辨識人臉、標誌與文字",
+  "文案除指定修改外沿用第二版，待教練重寫"
+ ]
+}
